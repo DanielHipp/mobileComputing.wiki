@@ -37,6 +37,5 @@ Das Arduino übernimmt anschließend diese Darstellung auf einer 16x16 Matrix.
    * 24.01.19: Präsentationen
 
 ### Optionale Erweiterungen
-   * Verschiedene Filter
-   * Auswahlfenster um aus vorhandenem Bild einen quadratischen Ausschnitt zu erlangen
+   * Verschiedene Filter zum anpassen
    * Icons anzeigen, bei Benachrichtigung der Apps
