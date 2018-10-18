@@ -3,6 +3,7 @@
 Anschluss einer LED-Matrix an ein Arduino welches über ein Handy angesprochen wird.
 Auf dieser Matrix wird entweder ein Bild oder eine Zeichenkette dargestellt.
 Diese Daten werden vom Handy via Bluetooth bereitgestellt.
+Die App bietet die Möglichkeit ein Bild aufzunehmen oder ein bereits vorhandenes aus der Galerie auszuwählen.
 Die Bilder werden auf der Handyapp in 16x16 Binärbilder konvertiert und können vorher angepasst werden. Hierfür öffnet sich ein zusätzliches Fenster in dem ein quadratischer Auschnitt aus dem gewählten Bild ausgeschnitten werden kann.
 Das Binärbild wird erstellt durch Umwandlung in ein Grauwertbild, anschließender Reduktion auf 16x16 Pixel und einer abschließenden Schwellwertreduktion.
 Es wird die Möglichkeit zu Lauftext und Diashow geben.
