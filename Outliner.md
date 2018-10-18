@@ -39,3 +39,4 @@ Das Arduino übernimmt anschließend diese Darstellung auf einer 16x16 Matrix.
 ### Optionale Erweiterungen
    * Verschiedene Filter zum anpassen
    * Icons anzeigen, bei Benachrichtigung der Apps
+
