@@ -1,0 +1,41 @@
+## Szenariobeschreibung:
+
+Anschluss einer LED-Matrix an ein Arduino welche über ein Handy angesprochen wird.
+Auf dieser Matrix wird entweder ein Bild oder eine Zeichenkette dargestellt.
+Diese Daten werden vom Handy via Bluetooth bereitgestellt.
+Die Bilder werden auf der Handyapp in ein 16x16 Binärbild konvertiert und können vorher angepasst werden. Beispielsweise mit Text. 
+Das Binärbild wird erstellt durch Umwandlung in ein Grauwertbild, anschließender Reduktion auf 16x16 Pixel und einer abschließenden Schwellwertreduktion.
+Das Arduino übernimmt anschließend diese Darstellung auf einer 16x16 Matrix. 
+
+## Hardware:
+   * Komponenten:
+        * Arduino Board
+        * MAX7219 4 in 1 Dot Matrix
+        * Bluetooth Modul (bsp. tinxi HC-05 6 Pin Wireless Transceiver Modul Serial)
+        * Breadboard + Kabel
+   * Technologien:
+        * Bluetooth
+   * Architektur (System/Software):
+        * maxMatrix (max7219) für Arduino
+        * Android Studio (IntelliJ) in Java für App
+
+## Risiken:
+   * Matrizen lassen sich nicht vernünftig zusammenfassen/bedienen
+   * Bluetoothverbindung kann nicht aufgebaut werden
+
+## Komplexität:
+   * Mittlere Komplexität, da keine Kenntnisse von Bluetooth und Androidprogrammierung vorhanden.
+
+## Zeitplan:
+   * 08.11.18: Hardware zusammengebaut, Handyemulator und erste Testversuche
+   * 22.11.18: Miniaturistische GUI für Testzwecke und erste Buchstaben darstellbar
+   * 06.11.18: Kommunikation über Bluetooth funktioniert
+   * 20.11.18: Bilderkonvertierung und Übertragung der Bilder funktioniert.
+   * 10.01.19: GUI 
+   * 16.01.19: Paperabgabe
+   * 24.01.19: Präsentationen
+
+### Optionale Erweiterungen
+   * Längere Texte als Lauftext
+   * Diashow
+   * Verschiedene Filter
