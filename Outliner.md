@@ -7,7 +7,9 @@ Die App bietet die Möglichkeit ein Bild aufzunehmen oder ein bereits vorhandene
 Die Bilder werden auf der Handyapp in 16x16 Binärbilder konvertiert und können vorher angepasst werden. Hierfür öffnet sich ein zusätzliches Fenster in dem ein quadratischer Auschnitt aus dem gewählten Bild ausgeschnitten werden kann.
 Das Binärbild wird erstellt durch Umwandlung in ein Grauwertbild, anschließender Reduktion auf 16x16 Pixel und einer abschließenden Schwellwertreduktion.
 Es wird die Möglichkeit zu Lauftext und Diashow geben.
-Das Arduino übernimmt anschließend diese Darstellung auf einer 16x16 Matrix. 
+Das Arduino übernimmt anschließend diese Darstellung auf einer 16x16 Matrix.
+Erweiterung:
+Anzeige von Terminen / Benachrichtigungen der Apps (Whatsapp u.co.)
 
 ## Hardware:
    * Komponenten:
