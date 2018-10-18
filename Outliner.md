@@ -1,9 +1,9 @@
 ## Szenariobeschreibung:
 
-Anschluss einer LED-Matrix an ein Arduino welche über ein Handy angesprochen wird.
+Anschluss einer LED-Matrix an ein Arduino welches über ein Handy angesprochen wird.
 Auf dieser Matrix wird entweder ein Bild oder eine Zeichenkette dargestellt.
 Diese Daten werden vom Handy via Bluetooth bereitgestellt.
-Die Bilder werden auf der Handyapp in ein 16x16 Binärbild konvertiert und können vorher angepasst werden. Beispielsweise mit Text. 
+Die Bilder werden auf der Handyapp in 16x16 Binärbilder konvertiert und können vorher angepasst werden.
 Das Binärbild wird erstellt durch Umwandlung in ein Grauwertbild, anschließender Reduktion auf 16x16 Pixel und einer abschließenden Schwellwertreduktion.
 Das Arduino übernimmt anschließend diese Darstellung auf einer 16x16 Matrix. 
 
