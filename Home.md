@@ -1,1 +1,1 @@
-Welcome to the mobileComputing wiki!
+[Outliner](https://github.com/DanielHipp/mobileComputing/wiki/Outliner)
