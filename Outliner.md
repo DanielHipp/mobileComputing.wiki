@@ -13,12 +13,11 @@ Anzeige von Terminen / Benachrichtigungen der Apps (Whatsapp u.co.)
 
 ## Hardware:
    * Komponenten:
-        * Arduino Board
+        * Raspberry Pi
         * MAX7219 4 in 1 Dot Matrix
-        * Bluetooth Modul (bsp. tinxi HC-05 6 Pin Wireless Transceiver Modul Serial)
         * Breadboard + Kabel
    * Technologien:
-        * Bluetooth
+        * WLAN
    * Architektur (System/Software):
         * maxMatrix (max7219) für Arduino
         * Android Studio (IntelliJ) in Java für App
